@@ -53,7 +53,7 @@ return {
 	{
 		"iamcco/markdown-preview.nvim",
 		ft = { "markdown" },
-		build = "cd app && corepack yarn install --frozen-lockfile",
+		build = "cd app && npm install",
 		keys = {
 			{
 				"<leader>m",
